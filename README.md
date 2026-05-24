@@ -146,19 +146,19 @@ cd proj-stopwatch-and-timer-react-chaicode
 Install dependencies:
 
 ```bash
-npm install
+pnpm install
 ```
 
 Start development server:
 
 ```bash
-npm run dev
+pnpm run dev
 ```
 
 Create production build:
 
 ```bash
-npm run build
+pnpm run build
 ```
 
 ---
